@@ -1,0 +1,37 @@
+scenario,policy,h_pain,resolved,total_mg,viol
+Drug response +20%,CQL + shield (proposed),3.6405,0.2,166.5667,0.0
+Drug response +20%,"CQL, tolerance hidden + shield",3.61,0.2667,175.13,0.0
+Drug response +20%,Oracle heuristic,3.6102,0.0,181.2,0.0
+Drug response +20%,Random,3.1784,33.3333,183.7333,0.0
+Drug response +20%,Standard protocol,3.9966,0.0,150.0333,0.0
+Drug response +20%,Titration protocol,3.3544,1.3333,205.35,0.0
+Drug response -20%,CQL + shield (proposed),4.1233,0.0,204.6133,0.0
+Drug response -20%,"CQL, tolerance hidden + shield",4.1184,0.0,210.4533,0.0
+Drug response -20%,Oracle heuristic,4.1009,0.0,220.9833,0.0
+Drug response -20%,Random,3.9258,14.3333,220.6,0.0
+Drug response -20%,Standard protocol,4.4504,0.0,184.2333,0.0
+Drug response -20%,Titration protocol,3.8288,0.6667,243.3667,0.0
+Noise SD x2,CQL + shield (proposed),3.7626,9.2667,181.0333,0.0
+Noise SD x2,"CQL, tolerance hidden + shield",3.7297,10.7333,188.6567,0.0
+Noise SD x2,Oracle heuristic,3.7614,13.0,194.1,0.0
+Noise SD x2,Random,3.4399,39.3333,189.3,0.0
+Noise SD x2,Standard protocol,4.1393,5.0,164.65,0.0
+Noise SD x2,Titration protocol,3.3861,21.0,215.25,0.0
+Nominal,CQL + shield (proposed),3.8537,0.0,183.4933,0.0
+Nominal,"CQL, tolerance hidden + shield",3.8356,0.0,190.6733,0.0
+Nominal,Oracle heuristic,3.817,0.0,199.75,0.0
+Nominal,Random,3.5014,27.0,200.0833,0.0
+Nominal,Standard protocol,4.1996,0.0,164.6167,0.0
+Nominal,Titration protocol,3.5334,2.0,223.1167,0.0
+Pain sensitivity +20%,CQL + shield (proposed),4.0183,0.0,197.39,0.0
+Pain sensitivity +20%,"CQL, tolerance hidden + shield",4.0086,0.0,204.4267,0.0
+Pain sensitivity +20%,Oracle heuristic,3.99,0.0,214.2667,0.0
+Pain sensitivity +20%,Random,3.7396,22.0,210.9667,0.0
+Pain sensitivity +20%,Standard protocol,4.3567,0.0,177.4,0.0
+Pain sensitivity +20%,Titration protocol,3.7321,0.6667,236.9,0.0
+Tolerance rate x2,CQL + shield (proposed),3.9491,0.0,186.2733,0.0
+Tolerance rate x2,"CQL, tolerance hidden + shield",3.9308,0.0,195.7833,0.0
+Tolerance rate x2,Oracle heuristic,3.8685,0.0,212.4,0.0
+Tolerance rate x2,Random,3.5952,27.3333,202.9667,0.0
+Tolerance rate x2,Standard protocol,4.276,0.0,169.5,0.0
+Tolerance rate x2,Titration protocol,3.6579,2.0,227.2833,0.0
